@@ -42,3 +42,7 @@ Find a 6 DoF transformation, including translation and rotation that best align 
 
 #### 7dof
 Find a 6+1 DoF transformation, including translation, rotation, and scaling, that best align the predictions to the GT poses.
+
+#### Which alignment is used?
+We mainly use 7dof alignment for evaluation since the systems are monocular system.
+However, for depth models (that metric depths are predicted) trained from stereo sequences, we use 6dof alignment instead.
